@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI',
+    sans-serif;
+  color: #e2e8f0;
+  background-color: #020617;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  @apply bg-slate-950 text-slate-100 min-h-screen;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.gradient-ring {
+  background: radial-gradient(
+      circle at top,
+      rgba(124, 106, 255, 0.25),
+      transparent 55%
+    ),
+    radial-gradient(
+      circle at 20% 20%,
+      rgba(14, 165, 233, 0.2),
+      transparent 50%
+    );
+}
+
+.card-surface {
+  @apply bg-slate-900/60 backdrop-blur-xl border border-white/10 shadow-soft-glow;
+}
