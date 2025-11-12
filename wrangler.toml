@@ -1,9 +1,0 @@
-name = "english-learning-frontend"
-pages_build_output_dir = "dist"
-
-[build]
-command = "npm run build"
-
-[vars]
-VITE_API_BASE_URL = "https://agent.lsshmx.shop"
-VITE_USE_API_MOCKS = "false"
